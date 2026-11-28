@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "updated_at": "2026-11-28T00:00:00Z",
+  "search_providers": [
+    { "id": "tavily",     "label": "Tavily",       "enabled": true, "requiresKey": true  },
+    { "id": "serper",     "label": "Serper",       "enabled": true, "requiresKey": true  },
+    { "id": "brave",      "label": "Brave",        "enabled": true, "requiresKey": true  },
+    { "id": "exa",        "label": "Exa",          "enabled": true, "requiresKey": true  },
+    { "id": "duckduckgo", "label": "DuckDuckGo",   "enabled": true, "requiresKey": false },
+    { "id": "searxng",    "label": "SearXNG",      "enabled": true, "requiresKey": false }
+  ],
+  "scrape_providers": [
+    { "id": "jina",        "label": "Jina Reader", "enabled": true, "requiresKey": false },
+    { "id": "firecrawl",   "label": "Firecrawl",   "enabled": true, "requiresKey": true  },
+    { "id": "readability", "label": "Readability", "enabled": true, "requiresKey": false }
+  ]
+}
