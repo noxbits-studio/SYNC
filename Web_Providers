@@ -1,12 +1,12 @@
 {
-  "version": 2,
-  "updated_at": "2026-12-20T00:00:00Z",
+  "version": 3,
+  "updated_at": "2026-12-23T00:00:00Z",
   "search_providers": [
     { "id": "exa",              "label": "Exa",              "enabled": true, "requiresKey": true  },
     { "id": "tavily",           "label": "Tavily",           "enabled": true, "requiresKey": true  },
     { "id": "langsearch",       "label": "LangSearch",       "enabled": true, "requiresKey": true  },
     { "id": "firecrawl_search", "label": "Firecrawl Search", "enabled": true, "requiresKey": true  },
-    { "id": "searxng",          "label": "SearXNG",          "enabled": true, "requiresKey": false },
+    { "id": "metasearch",       "label": "Meta Search",      "enabled": true, "requiresKey": false },
     { "id": "duckduckgo",       "label": "DuckDuckGo",       "enabled": true, "requiresKey": false }
   ],
   "scrape_providers": [
